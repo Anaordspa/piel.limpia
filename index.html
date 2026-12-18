@@ -2,8 +2,8 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8">
-<title>Anaordspa | Piel limpia y sana</title>
-<meta name="claude:search" content="Página web de Anaordspa, un negocio de cosmetología en Ecuador, con vistas de inicio, nosotros, servicios, consejos, galería y contacto. Diseño en rosa suave y blanco con panel de administración para que la dueña edite textos y fotos.">
+<title>Anaordspa · Admin</title>
+<meta name="claude:search" content="Panel privado de administración de la página de Anaordspa: edita textos, fotos, servicios, consejos y páginas nuevas.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500&display=swap">
 <style>
@@ -61,11 +61,31 @@ nav a.link.active{background:var(--accent);color:#fff}
 .social a{color:var(--ad);text-decoration:none;background:var(--soft);padding:8px 18px;border-radius:20px;font-size:.9rem}
 footer{text-align:center;padding:26px 5% 90px;color:var(--muted);font-size:.85rem;background:var(--bg2)}
 .wa{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));background:#25d366;color:#fff;border-radius:50%;width:56px;height:56px;display:flex;align-items:center;justify-content:center;font-size:1.6rem;text-decoration:none;box-shadow:0 6px 18px rgba(0,0,0,.25);z-index:25}
+/* admin */
+#ab{position:fixed;left:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:40;background:var(--ad);color:#fff;border:0;border-radius:30px;padding:13px 20px;font:500 .9rem 'Poppins',sans-serif;box-shadow:0 6px 18px rgba(0,0,0,.25);cursor:pointer}
+#dr{position:fixed;top:0;bottom:0;right:0;width:min(420px,100%);background:#fff;z-index:50;box-shadow:-10px 0 40px rgba(0,0,0,.2);transform:translateX(105%);transition:.3s;display:flex;flex-direction:column;padding-top:env(safe-area-inset-top,0px)}
+#dr.open{transform:none}
+#dr header{padding:16px 18px;background:var(--soft);display:flex;justify-content:space-between;align-items:center}
+#dr header b{font-family:'Playfair Display',serif;font-size:1.2rem;color:var(--ad)}
+#db{overflow:auto;padding:12px 18px;flex:1}
+#dr details{border:1px solid var(--soft);border-radius:14px;margin-bottom:10px;padding:0 12px}
+#dr summary{cursor:pointer;padding:12px 0;font-weight:500;color:var(--ad)}
+.f{margin-bottom:12px}
+.f label{display:block;font-size:.76rem;color:var(--muted);margin-bottom:3px}
+#dr input[type=text],#dr textarea{width:100%;border:1px solid #f1d3dd;border-radius:10px;padding:9px 11px;font:inherit;font-size:.88rem;color:var(--text);background:#fff}
+#dr textarea{min-height:76px;resize:vertical}
+.th{width:100%;max-height:110px;object-fit:cover;border-radius:10px;display:block;margin-bottom:6px}
+.sm{background:var(--soft);color:var(--ad);border:0;border-radius:14px;padding:5px 12px;font:inherit;font-size:.78rem;cursor:pointer;margin:4px 4px 0 0}
+.item{background:var(--bg2);border-radius:12px;padding:10px;margin-bottom:10px}
+#dr footer{padding:12px 18px;background:#fff;border-top:1px solid var(--soft);text-align:center}
+#dr footer .btn{width:100%}
+#st{font-size:.8rem;color:var(--muted);margin-top:6px;min-height:1.2em}
 @media(max-width:800px){.hero{grid-template-columns:1fr;padding:50px 5%;min-height:0}nav{justify-content:center}.btn.alt{margin:10px 0 0}}
 </style>
 </head>
 <body>
 <div id="app"></div>
+<div id="adm"></div>
 <script id="data" type="application/json">{"brand":"Anaordspa","tag":"COSMETOLOGÍA","footer":"© 2026 Anaordspa · Piel limpia, piel sana. 🌸","hero":{"tag":"Cosmetología & bienestar","title":"Piel *limpia y sana*, porque la salud siempre va primero","t1":"En Anaordspa creemos que una piel hermosa es el reflejo de una piel sana. Cuidamos tu rostro y tu cuerpo con tratamientos profesionales, pensados para que te veas bien y te sientas mejor.","t2":"Un negocio nuevo, hecho con dedicación, formación y mucho cariño por tu bienestar.","cardTitle":"¿Qué es Anaordspa?","cardText":"Un espacio de cosmetología donde la prioridad es la salud de tu piel: limpiarla, nutrirla y protegerla.","pills":"Piel sana, Limpieza profunda, Bienestar","img":""},"about":{"title":"Sobre Anaordspa","text":"Anaordspa nace de la pasión por la cosmetología y del deseo de ayudar a las personas a cuidar su piel de forma responsable. Entendemos que la salud está por encima de todo, y una piel limpia es una piel que respira, se regenera y luce radiante. Cada tratamiento se realiza con atención personalizada, higiene y productos adecuados para cada tipo de piel.","quote":"“Una piel sana es la mejor forma de belleza.”","img":""},"services":{"title":"Nuestros servicios","sub":"Tratamientos pensados para cuidar tu piel desde adentro hacia afuera.","items":[{"i":"✨","t":"Limpieza facial profunda","d":"Eliminamos impurezas, exceso de grasa y células muertas para una piel fresca y renovada.","img":""},{"i":"🪵","t":"Maderoterapia","d":"Masaje corporal con instrumentos de madera que ayuda a moldear, drenar y relajar.","img":""},{"i":"💧","t":"Hidratación","d":"Tratamientos que devuelven suavidad, luminosidad y elasticidad a tu piel.","img":""},{"i":"💗","t":"Asesoría personalizada","d":"Te orientamos sobre la rutina de cuidado ideal según tu tipo de piel.","img":""}]},"tips":{"title":"¿Por qué una piel limpia?","sub":"Pequeños hábitos que hacen una gran diferencia.","quote":"Lo más importante siempre es tu salud.","items":[{"i":"🛡️","t":"Protege","d":"Una piel limpia funciona mejor como barrera frente al ambiente."},{"i":"🌱","t":"Previene","d":"Reduce la acumulación de impurezas que pueden causar brotes."},{"i":"☀️","t":"Usa protector solar","d":"Cuídala todos los días del sol, incluso cuando está nublado."},{"i":"🚰","t":"Hidrátate","d":"Beber agua y usar crema adecuada mantiene tu piel suave."}]},"extra":[],"gallery":{"title":"Galería","sub":"Mira nuestro trabajo y el cuidado que ponemos en cada detalle.","imgs":[]},"contact":{"title":"Contacto","sub":"Escríbenos y agenda tu cita. ¡Te esperamos!","phone":"096 847 3538","wa":"593968473538","ig":"","tt":"","fb":""}}</script>
 <script>
 /* =====================================================================
@@ -126,6 +146,94 @@ function route(){
 window.addEventListener('hashchange',function(){route();window.scrollTo(0,0)});
 site();
 
+/* ---------- panel de administración ---------- */
+/* ---- GUÍA PARA EL ADMIN ----
+   - Cada grupo del panel se define en la lista GROUPS (abajo). Un campo es:
+     ['Etiqueta','ruta.en.el.json','a']   -> 'a' = cuadro grande, 'i' = foto, sin letra = texto corto.
+   - Para un campo nuevo: agrégalo al JSON (#data), a GROUPS y muéstralo en site().
+   - Para una lista nueva con botón "Agregar": copia el patrón de 'Servicios' en GROUPS
+     y agrega su modelo en NEW.
+   - Guardar y publicar: en Claude actualiza la página; fuera de Claude descarga anaordspa.html.
+   - Tus cambios también se guardan solos en este navegador (localStorage). */
+var KEY='anaordspa_admin';
+function save(){try{if(!window.claude)localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
+try{if(!window.claude){var sv=localStorage.getItem(KEY);if(sv){S=JSON.parse(sv);S.extra=S.extra||[]}}}catch(e){}
+var _site=site;site=function(){_site();save()};
+site();
+var adm=document.getElementById('adm');
+var GROUPS=[
+ ['🏠 Inicio',[['Etiqueta pequeña','hero.tag'],['Título (usa *asteriscos* para resaltar)','hero.title','a'],['Párrafo 1','hero.t1','a'],['Párrafo 2','hero.t2','a'],['Título de la tarjeta','hero.cardTitle'],['Texto de la tarjeta','hero.cardText','a'],['Etiquetas (separadas por coma)','hero.pills'],['Foto de portada','hero.img','i']]],
+ ['💗 Nosotros',[['Título','about.title'],['Texto','about.text','a'],['Frase destacada','about.quote'],['Foto','about.img','i']]],
+ ['✨ Servicios',[['Título','services.title'],['Subtítulo','services.sub','a']],'services.items',[['Emoji','i'],['Nombre','t'],['Descripción','d','a'],['Foto','img','i']],'+ Agregar servicio',{i:'🌸',t:'Nuevo servicio',d:'Descripción del servicio',img:''}],
+ ['🌿 Consejos',[['Título','tips.title'],['Subtítulo','tips.sub','a'],['Frase destacada','tips.quote']],'tips.items',[['Emoji','i'],['Título','t'],['Texto','d','a']],'+ Agregar consejo',{i:'💡',t:'Nuevo consejo',d:'Texto del consejo'}],
+ ['📷 Galería',[['Título','gallery.title'],['Subtítulo','gallery.sub','a']],'gallery'],
+ ['📞 Contacto',[['Título','contact.title'],['Subtítulo','contact.sub','a'],['Teléfono (se muestra)','contact.phone'],['WhatsApp (solo números, con código 593)','contact.wa'],['Instagram (enlace https://)','contact.ig'],['TikTok (enlace https://)','contact.tt'],['Facebook (enlace https://)','contact.fb']]],
+ ['⚙️ General',[['Nombre del negocio','brand'],['Subtítulo del logo','tag'],['Texto del pie de página','footer']]]
+];
+function fld(l,p,t){
+  var v=gp(p);
+  if(t==='i')return '<div class="f"><label>'+esc(l)+'</label>'+(im(v)?'<img class="th" src="'+im(v)+'" alt="">':'')+'<input type="file" accept="image/*" data-img="'+p+'">'+(v?'<button class="sm" data-act="clr" data-p="'+p+'">Quitar foto</button>':'')+'</div>';
+  if(t==='a')return '<div class="f"><label>'+esc(l)+'</label><textarea data-p="'+p+'">'+esc(v)+'</textarea></div>';
+  return '<div class="f"><label>'+esc(l)+'</label><input type="text" data-p="'+p+'" value="'+esc(v)+'"></div>';
+}
+function panel(){
+  var d=document.getElementById('db'),top=d?d.scrollTop:0;
+  var html=GROUPS.map(function(g){
+    var s='<details><summary>'+g[0]+'</summary>'+g[1].map(function(f){return fld(f[0],f[1],f[2])}).join('');
+    if(g[2]==='gallery'){
+      s+='<div class="f"><label>Fotos de la galería</label><input type="file" accept="image/*" multiple data-gal="1"></div>'+S.gallery.imgs.map(function(u,n){return '<div class="item"><img class="th" src="'+im(u)+'" alt=""><button class="sm" data-act="del" data-l="gallery.imgs" data-n="'+n+'">Eliminar foto</button></div>'}).join('');
+    }else if(g[2]){
+      s+=gp(g[2]).map(function(it,n){return '<div class="item"><b style="font-size:.8rem;color:var(--ad)">#'+(n+1)+'</b>'+g[3].map(function(f){return fld(f[0],g[2]+'.'+n+'.'+f[1],f[2])}).join('')+'<button class="sm" data-act="del" data-l="'+g[2]+'" data-n="'+n+'">Eliminar</button></div>'}).join('')+'<button class="sm" data-act="add" data-l="'+g[2]+'" data-k="'+(g[2]==='services.items'?0:1)+'">'+g[4]+'</button>';
+    }
+    return s+'</details>';
+  }).join('');
+  html+='<details><summary>➕ Páginas nuevas</summary>'+S.extra.map(function(p,n){var b='extra.'+n;return '<div class="item"><b style="font-size:.8rem;color:var(--ad)">Página #'+(n+1)+'</b>'+fld('Nombre en el menú',b+'.n')+fld('Título',b+'.t')+fld('Texto',b+'.d','a')+fld('Foto',b+'.img','i')+p.items.map(function(it,k){var q=b+'.items.'+k;return '<div class="item">'+fld('Emoji',q+'.i')+fld('Título de tarjeta',q+'.t')+fld('Texto',q+'.d','a')+'<button class="sm" data-act="del" data-l="'+b+'.items" data-n="'+k+'">Eliminar tarjeta</button></div>'}).join('')+'<button class="sm" data-act="addi" data-l="'+b+'.items">+ Agregar tarjeta</button><button class="sm" data-act="del" data-l="extra" data-n="'+n+'">Eliminar página</button></div>'}).join('')+'<button class="sm" data-act="addp">+ Agregar página nueva (aparece en el menú)</button></details>';
+  document.getElementById('dr').innerHTML='<header><b>Admin Anaordspa</b><button class="sm" data-act="close">Cerrar ✕</button></header><div id="db">'+html+'</div><footer><button class="btn" data-act="pub">Guardar y publicar cambios</button><div id="st">Panel privado. Los cambios se ven al instante; al terminar pulsa guardar (descarga tu página pública actualizada).</div></footer>';
+  document.getElementById('db').scrollTop=top;
+}
+var NEW=[GROUPS[2][5],GROUPS[3][5]];
+function shrink(file,max){return new Promise(function(res){var r=new FileReader();r.onload=function(){var i=new Image();i.onload=function(){var k=Math.min(1,max/Math.max(i.width,i.height)),c=document.createElement('canvas');c.width=Math.round(i.width*k);c.height=Math.round(i.height*k);c.getContext('2d').drawImage(i,0,0,c.width,c.height);res(c.toDataURL('image/jpeg',.8))};i.src=r.result};r.readAsDataURL(file)})}
+function st(t){var e=document.getElementById('st');if(e)e.textContent=t}
+async function publish(){
+  try{
+    var c=document.documentElement.cloneNode(true);
+    c.querySelector('#app').innerHTML='';
+    var ad=c.querySelector('#adm');ad.innerHTML='';ad.removeAttribute('class');ad.removeAttribute('style');
+    c.querySelector('#data').textContent=JSON.stringify(S).replace(/</g,'\\u003c');
+    var html='<!DOCTYPE html>\n'+c.outerHTML;
+    var a=window.claude&&await claude.use('artifact');
+    if(a){st('Guardando…');await a.publish(html);st('¡Guardado! Para que se vea en la web pública, escríbele a Claude: «actualiza la web».');return}
+    var k=html.indexOf('/* ---------- '+'panel'),e=html.indexOf('</scr'+'ipt>',k);
+    html=html.slice(0,k)+html.slice(e);
+    var m=html.indexOf('/* adm'+'in */'),m2=html.indexOf('@media(max-width:800px)',m);
+    html=html.slice(0,m)+html.slice(m2);
+    html=html.replace('<div id="adm"></div>\n','').replace(/<title>[^<]*<\/title>/,'<title>Anaordspa · Admin</title>');
+    var l=document.createElement('a');l.href=URL.createObjectURL(new Blob([html],{type:'text/html'}));l.download='anaordspa.html';document.body.appendChild(l);l.click();l.remove();
+    st('Listo: se descargó anaordspa.html, tu página pública actualizada. Súbela a tu hosting.');
+  }catch(e){st('No se pudo guardar'+(e&&e.message?': '+e.message:'')+'.')}
+}
+adm.addEventListener('input',function(e){var t=e.target,p=t.dataset.p;if(p&&(t.tagName==='INPUT'||t.tagName==='TEXTAREA')){sp(p,t.value);site()}});
+adm.addEventListener('change',async function(e){
+  var t=e.target;if(!t.files||!t.files.length)return;
+  if(t.dataset.img){sp(t.dataset.img,await shrink(t.files[0],900))}
+  else if(t.dataset.gal){for(var i=0;i<t.files.length;i++)S.gallery.imgs.push(await shrink(t.files[i],900))}
+  else return;
+  site();panel();
+});
+adm.addEventListener('click',function(e){
+  var b=e.target.closest('[data-act]');if(!b)return;
+  var a=b.dataset.act,dr=document.getElementById('dr');
+  if(a==='open'){dr.classList.add('open')}
+  else if(a==='close'){dr.classList.remove('open')}
+  else if(a==='pub'){publish()}
+  else if(a==='clr'){sp(b.dataset.p,'');site();panel()}
+  else if(a==='del'){gp(b.dataset.l).splice(+b.dataset.n,1);site();panel()}
+  else if(a==='addp'){S.extra.push({n:'Nueva página',t:'Título de la página',d:'Escribe aquí el texto.',img:'',items:[]});site();panel()}
+  else if(a==='addi'){gp(b.dataset.l).push({i:'💡',t:'Nueva tarjeta',d:'Texto de la tarjeta'});site();panel()}
+  else if(a==='add'){gp(b.dataset.l).push(JSON.parse(JSON.stringify(NEW[+b.dataset.k])));site();panel()}
+});
+adm.innerHTML='<button id="ab" data-act="open">✏️ Editar</button><div id="dr"></div>';
+panel();document.getElementById('dr').classList.add('open');
 </script>
 </body>
 </html>
